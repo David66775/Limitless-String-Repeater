@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset = "Utf-8">
+    <title>Limitless String Repeater</title>
+    
+    <style id = "Im The Biggest Tag In The Entire Webpage Cuz I'm Built Different.">
+      textarea {
+        width: 98vw;
+      }
+      #Output {
+        height: 40vh;
+      }
+      #Input {
+        height: 15vh;
+      }
+      #Input2 {
+        
+      }
+      button {
+        
+      }
+      #start {
+        
+      }
+      #stop {
+        
+      }
+      h1 {
+        font-size: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Limitless String Repeater Tool</h1>
+    <textarea id = "Output" placeholder = "Output"></textarea>
+    <textarea id = "Input" placeholder = "String to repeat"></textarea>
+    <input type = "Number" placeholder = "Number of repetitions" id = "Input2">
+    <button onclick = "s()" id = "start">Start</button> <button id = "stop" onclick = "r()">Refresh</button>
+    <p>See also: <a href = "https://david66775.github.io/automatic-disco/" target = "_blank">Repetitive String Generator Tool</a>.</p>
+    <script id = "The Style Tag Is Wrong!! I'm Bigger!!!!">
+      const Output = document.getElementById("Output");
+      const Input = document.getElementById("Input");
+      const Input2 = document.getElementById("Input2");
+      let freezed = null;
+      let limit = null;
+      let x = null;
+      function s() {
+        let I = window.setInterval(start, 1);
+      }
+      function start() {
+        if (freezed === null) {
+          limit = Number(Input2.value);
+          x = 0;
+          freezed = false;
+        }
+        if (freezed === false && x <= limit) {
+          x++;
+          Output.innerHTML += Input.value;
+        }
+        if (freezed === true) {
+          freezed = false;
+        }
+      }
+      function r() {
+        location.reload();
+      }
+      
+    </script>
+  </body>
+</html>
